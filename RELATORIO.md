@@ -6,8 +6,8 @@
 
 ## Identificação
 
-- **Nome**: <mark>`<preencher>`</mark>
-- **Cartão UFRGS:** <mark>`<preencher>`</mark>
+- **Nome**: <mark>`Bruno Machado Haberkamp`</mark>
+- **Cartão UFRGS:** <mark>`00314594`</mark>
 
 ## Dados utilizados
 
@@ -17,7 +17,7 @@
 > - Se houver mais de um conjunto de dados, liste todos separadamente.
 > - Para cada conjunto de dados, inclua também uma **descrição curta** explicando os dados.
 
-1. **Dataset 1**: <mark>`<link>`</mark>
+1. **Dataset 1**: <mark>`https://dadosabertos.poa.br/dataset/acidentes-de-transito-acidentes`</mark>
     * **Descrição curta**: <mark>`<preencher>`</mark>
 2. **Dataset 2**: <mark>`<link>`</mark>
     * **Descrição curta**: <mark>`<preencher>`</mark>
